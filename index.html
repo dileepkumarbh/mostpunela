@@ -75,6 +75,8 @@
   .grid{display:grid;gap:18px}
   .g3{grid-template-columns:repeat(3,1fr)}
   .g4{grid-template-columns:repeat(4,1fr)}
+  .gg{grid-template-columns:repeat(3,1fr)}
+  @media(max-width:760px){.gg{grid-template-columns:1fr 1fr;gap:12px}}
   @media(max-width:900px){.g4{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:760px){.g3{grid-template-columns:1fr}}
   @media(max-width:480px){.g4{grid-template-columns:1fr 1fr;gap:12px}}
@@ -104,6 +106,7 @@
 
   /* GEAR */
   .gear .thumb{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:56px;background:radial-gradient(circle at 50% 40%,#2a1a10,#121213 70%)}
+  .gear .gg .thumb{aspect-ratio:16/10}
   .gear .body{padding:14px}
   .gear h3{font-size:22px}
   .gear .buy{margin-top:12px;display:block;text-align:center;background:var(--orange);color:#111;font-weight:700;font-size:14px;padding:10px;border-radius:12px}
@@ -183,8 +186,8 @@
   <div class="wrap">
     <div class="stats">
       <div class="stat"><b>7.3M+</b><span>YouTube views</span></div>
-      <div class="stat"><b>1M+</b><span>Views on top Short</span></div>
-      <div class="stat"><b>317K</b><span>Views on top Reel</span></div>
+      <div class="stat"><b>5M+</b><span>Views on top Short</span></div>
+      <div class="stat"><b>1M+</b><span>Views on top Reel</span></div>
       <div class="stat"><b>170+</b><span>Videos posted</span></div>
     </div>
   </div>
@@ -200,7 +203,7 @@
     </div>
     <div class="grid g3">
       <a class="card" href="https://www.youtube.com/shorts/vNxPsiWVEW8" target="_blank" rel="noopener">
-        <div class="thumb vthumb"><img src="https://i.ytimg.com/vi/vNxPsiWVEW8/hqdefault.jpg" alt="" loading="lazy"><span class="pill">1M+ views</span><div class="play"><span></span></div></div>
+        <div class="thumb vthumb"><img src="https://i.ytimg.com/vi/vNxPsiWVEW8/hqdefault.jpg" alt="" loading="lazy"><span class="pill">5M+ views</span><div class="play"><span></span></div></div>
         <div class="body"><h3>Top YouTube Short</h3><p>My most-watched Short on YouTube.</p><span class="more">Watch now →</span></div>
       </a>
       <a class="card" href="https://www.youtube.com/shorts/dDeD8MMpyqI" target="_blank" rel="noopener">
@@ -208,7 +211,7 @@
         <div class="body"><h3>Second Viral Short</h3><p>Another one riders couldn't stop sharing.</p><span class="more">Watch now →</span></div>
       </a>
       <a class="card" href="https://www.instagram.com/reel/DgHG8vBPD_y/" target="_blank" rel="noopener">
-        <div class="thumb vthumb"><div class="ph">BACH GAYA 😅</div><span class="pill">317K views</span><div class="play"><span></span></div></div>
+        <div class="thumb vthumb"><div class="ph">BACH GAYA 😅</div><span class="pill">1M+ views</span><div class="play"><span></span></div></div>
         <div class="body"><h3>"Bach Gaya" Reel</h3><p>The near-miss moment that went viral on Instagram.</p><span class="more">Watch on Instagram →</span></div>
       </a>
     </div>
@@ -270,17 +273,16 @@
       <h2>My Gear</h2>
       <p>Everything I ride and shoot with. Tested on real rides.</p>
     </div>
-    <!-- ADD_AFFILIATE: replace each href="#" with your affiliate link.
-         To use a product photo: replace the emoji div with <img src="images/gear-helmet.jpg" alt=""> -->
-    <div class="grid g4">
-      <div class="card"><div class="thumb">🪖</div><div class="body"><h3>Helmet</h3><p>ADD_ Brand &amp; model</p><a class="buy" href="#" target="_blank" rel="noopener sponsored">Check price</a></div></div>
-      <div class="card"><div class="thumb">🧥</div><div class="body"><h3>Riding Jacket</h3><p>ADD_ Brand &amp; model</p><a class="buy" href="#" target="_blank" rel="noopener sponsored">Check price</a></div></div>
-      <div class="card"><div class="thumb">🧤</div><div class="body"><h3>Gloves</h3><p>ADD_ Brand &amp; model</p><a class="buy" href="#" target="_blank" rel="noopener sponsored">Check price</a></div></div>
-      <div class="card"><div class="thumb">📷</div><div class="body"><h3>Camera</h3><p>ADD_ Brand &amp; model</p><a class="buy" href="#" target="_blank" rel="noopener sponsored">Check price</a></div></div>
-      <div class="card"><div class="thumb">🎙️</div><div class="body"><h3>Mic</h3><p>ADD_ Brand &amp; model</p><a class="buy" href="#" target="_blank" rel="noopener sponsored">Check price</a></div></div>
-      <div class="card"><div class="thumb">📱</div><div class="body"><h3>Phone Mount</h3><p>ADD_ Brand &amp; model</p><a class="buy" href="#" target="_blank" rel="noopener sponsored">Check price</a></div></div>
-      <div class="card"><div class="thumb">🛢️</div><div class="body"><h3>Chain Lube</h3><p>ADD_ Brand &amp; model</p><a class="buy" href="#" target="_blank" rel="noopener sponsored">Check price</a></div></div>
-      <div class="card"><div class="thumb">🧽</div><div class="body"><h3>WD-40</h3><p>For rust &amp; noisy moving parts</p><a class="buy" href="#" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+    <div class="grid gg">
+      <div class="card"><div class="thumb">🪖</div><div class="body"><h3>Helmet</h3><p>The helmet I ride with every day</p><a class="buy" href="https://link.amazon/B03AetGwM" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">🧥</div><div class="body"><h3>Riding Jacket</h3><p>My riding jacket for daily and long rides</p><a class="buy" href="https://link.amazon/B0f9gDcGI" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">🧤</div><div class="body"><h3>Gloves</h3><p>Grip and protection for every ride</p><a class="buy" href="https://link.amazon/B03V4LprL" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">📷</div><div class="body"><h3>Camera</h3><p>What I shoot my ride videos with</p><a class="buy" href="https://link.amazon/B0aJU8aXF" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">🎙️</div><div class="body"><h3>Mic</h3><p>Clear voice even while riding</p><a class="buy" href="https://link.amazon/B0cbbfsvr" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">📱</div><div class="body"><h3>Phone Mount</h3><p>Holds my phone steady for navigation</p><a class="buy" href="https://link.amazon/B0cdmOJwT" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">🛢️</div><div class="body"><h3>Chain Lube</h3><p>Keeps the chain smooth and quiet</p><a class="buy" href="https://link.amazon/B03hKBGLf" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">🧽</div><div class="body"><h3>WD-40</h3><p>For rust and noisy moving parts</p><a class="buy" href="https://link.amazon/B08TnYc44" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">🎨</div><div class="body"><h3>Paint</h3><p>For touch-ups and a fresh look</p><a class="buy" href="https://link.amazon/B07dQmxB9" target="_blank" rel="noopener sponsored">Check price</a></div></div>
     </div>
     <p class="note">* Some links above are affiliate links. If you buy through them, I may earn a small commission at no extra cost to you. It helps keep the channel running. 🙏</p>
   </div>
